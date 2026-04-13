@@ -1,0 +1,93 @@
+[INFO ] 2026-04-13 11:54:23.764 [main] ClothStore - Inside setup() method
+[DEBUG] 2026-04-13 11:54:23.769 [main] ClothStore - Logger initialized successfully
+[INFO ] 2026-04-13 11:54:28.498 [main] ClothStore - url opened
+[INFO ] 2026-04-13 11:54:33.040 [main] ClothStore - clicked Signup link
+[INFO ] 2026-04-13 11:54:33.723 [main] ClothStore - Login Credentials entered
+[INFO ] 2026-04-13 11:54:37.811 [main] ClothStore - clicked Login button
+[INFO ] 2026-04-13 11:54:38.980 [main] ClothStore - Login Failed
+[INFO ] 2026-04-13 11:54:42.413 [main] ClothStore - Inside setup() method
+[DEBUG] 2026-04-13 11:54:42.414 [main] ClothStore - Logger initialized successfully
+[INFO ] 2026-04-13 11:54:46.419 [main] ClothStore - url opened
+[INFO ] 2026-04-13 11:54:46.421 [main] ClothStore - Testcase SearchProduct started
+[INFO ] 2026-04-13 11:54:48.120 [main] ClothStore - User entered login credentials
+[INFO ] 2026-04-13 11:54:48.245 [main] ClothStore - User clicked on login button
+[INFO ] 2026-04-13 11:54:54.092 [main] ClothStore - User clicked on product link
+[INFO ] 2026-04-13 11:54:54.905 [main] ClothStore - Testcase BuyProduct started
+[INFO ] 2026-04-13 11:55:53.017 [main] ClothStore - Inside setup() method
+[DEBUG] 2026-04-13 11:55:53.024 [main] ClothStore - Logger initialized successfully
+[INFO ] 2026-04-13 11:55:56.976 [main] ClothStore - url opened
+[INFO ] 2026-04-13 11:55:57.011 [main] ClothStore - Testcase SearchProduct started
+[INFO ] 2026-04-13 11:55:58.807 [main] ClothStore - User entered login credentials
+[INFO ] 2026-04-13 11:56:01.869 [main] ClothStore - User clicked on login button
+[INFO ] 2026-04-13 11:56:06.135 [main] ClothStore - User clicked on product link
+[INFO ] 2026-04-13 11:56:06.461 [main] ClothStore - User entered product name in search box Tshirt
+[INFO ] 2026-04-13 11:56:10.323 [main] ClothStore - User clicked on search box
+[INFO ] 2026-04-13 11:56:12.182 [main] ClothStore - User clicked on view product
+[INFO ] 2026-04-13 11:56:12.381 [main] ClothStore - Search product test passed
+[INFO ] 2026-04-13 11:56:13.722 [main] ClothStore - Testcase BuyProduct started
+[INFO ] 2026-04-13 11:56:14.706 [main] ClothStore - User clicked on Signup link
+[INFO ] 2026-04-13 11:56:15.220 [main] ClothStore - User entered login creds
+[INFO ] 2026-04-13 11:56:17.763 [main] ClothStore - User clicked on Login button
+[INFO ] 2026-04-13 11:56:19.892 [main] ClothStore - User clicked on products link
+[INFO ] 2026-04-13 11:56:20.187 [main] ClothStore - User entered product name in search box
+[INFO ] 2026-04-13 11:56:21.255 [main] ClothStore - User clicked on search button
+[INFO ] 2026-04-13 11:56:22.824 [main] ClothStore - User clicked on view product
+[INFO ] 2026-04-13 11:56:23.243 [main] ClothStore - User entered product quantity in search box
+[INFO ] 2026-04-13 11:56:23.413 [main] ClothStore - User clicked on add to cart button
+[INFO ] 2026-04-13 11:56:25.039 [main] ClothStore - User clicked on View cart link
+[INFO ] 2026-04-13 11:56:26.901 [main] ClothStore - User clicked on Checkout button
+[INFO ] 2026-04-13 11:56:28.074 [main] ClothStore - User clicked on place order button
+[INFO ] 2026-04-13 11:56:28.992 [main] ClothStore - User entered payment details on payments page
+[INFO ] 2026-04-13 11:56:31.363 [main] ClothStore - User clicked on submit button
+[INFO ] 2026-04-13 12:01:15.656 [main] ClothStore - Inside setup() method
+[DEBUG] 2026-04-13 12:01:15.663 [main] ClothStore - Logger initialized successfully
+[INFO ] 2026-04-13 12:01:18.686 [main] ClothStore - url opened
+[INFO ] 2026-04-13 12:01:18.719 [main] ClothStore - Testcase SearchProduct started
+[INFO ] 2026-04-13 12:01:20.430 [main] ClothStore - User entered login credentials
+[INFO ] 2026-04-13 12:01:22.705 [main] ClothStore - User clicked on login button
+[INFO ] 2026-04-13 12:01:31.735 [main] ClothStore - User clicked on product link
+[INFO ] 2026-04-13 12:01:32.057 [main] ClothStore - User entered product name in search box Tshirt
+[INFO ] 2026-04-13 12:01:36.241 [main] ClothStore - User clicked on search box
+[INFO ] 2026-04-13 12:01:37.230 [main] ClothStore - User clicked on view product
+[INFO ] 2026-04-13 12:01:37.588 [main] ClothStore - Search product test passed
+[INFO ] 2026-04-13 12:01:38.728 [main] ClothStore - Testcase BuyProduct started
+[INFO ] 2026-04-13 12:01:39.811 [main] ClothStore - User clicked on Signup link
+[INFO ] 2026-04-13 12:01:40.299 [main] ClothStore - User entered login creds
+[INFO ] 2026-04-13 12:01:40.397 [main] ClothStore - User clicked on Login button
+[INFO ] 2026-04-13 12:01:47.997 [main] ClothStore - User clicked on products link
+[INFO ] 2026-04-13 12:01:48.303 [main] ClothStore - User entered product name in search box
+[INFO ] 2026-04-13 12:01:50.095 [main] ClothStore - User clicked on search button
+[INFO ] 2026-04-13 12:01:51.092 [main] ClothStore - User clicked on view product
+[INFO ] 2026-04-13 12:01:51.527 [main] ClothStore - User entered product quantity in search box
+[INFO ] 2026-04-13 12:01:51.677 [main] ClothStore - User clicked on add to cart button
+[INFO ] 2026-04-13 12:01:53.106 [main] ClothStore - User clicked on View cart link
+[INFO ] 2026-04-13 12:01:54.773 [main] ClothStore - User clicked on Checkout button
+[INFO ] 2026-04-13 12:01:55.758 [main] ClothStore - User clicked on place order button
+[INFO ] 2026-04-13 12:01:56.861 [main] ClothStore - User entered payment details on payments page
+[INFO ] 2026-04-13 12:02:00.795 [main] ClothStore - User clicked on submit button
+[INFO ] 2026-04-13 15:35:26.906 [main] ClothStore - Inside setup() method
+[DEBUG] 2026-04-13 15:35:26.913 [main] ClothStore - Logger initialized successfully
+[INFO ] 2026-04-13 15:35:31.586 [main] ClothStore - url opened
+[INFO ] 2026-04-13 15:35:31.635 [main] ClothStore - Testcase SearchProduct started
+[INFO ] 2026-04-13 15:35:34.542 [main] ClothStore - User entered login credentials
+[INFO ] 2026-04-13 15:35:34.715 [main] ClothStore - User clicked on login button
+[INFO ] 2026-04-13 15:35:43.149 [main] ClothStore - User clicked on product link
+[INFO ] 2026-04-13 15:35:44.537 [main] ClothStore - User entered product name in search box Tshirt
+[INFO ] 2026-04-13 15:35:46.880 [main] ClothStore - User clicked on search box
+[INFO ] 2026-04-13 15:35:48.970 [main] ClothStore - User clicked on view product
+[INFO ] 2026-04-13 15:35:49.408 [main] ClothStore - Search product test passed
+[INFO ] 2026-04-13 15:35:51.658 [main] ClothStore - Testcase BuyProduct started
+[INFO ] 2026-04-13 15:35:53.673 [main] ClothStore - User clicked on Signup link
+[INFO ] 2026-04-13 15:35:55.040 [main] ClothStore - User entered login creds
+[INFO ] 2026-04-13 15:36:00.711 [main] ClothStore - User clicked on Login button
+[INFO ] 2026-04-13 15:36:03.459 [main] ClothStore - User clicked on products link
+[INFO ] 2026-04-13 15:36:03.821 [main] ClothStore - User entered product name in search box
+[INFO ] 2026-04-13 15:36:06.325 [main] ClothStore - User clicked on search button
+[INFO ] 2026-04-13 15:36:07.870 [main] ClothStore - User clicked on view product
+[INFO ] 2026-04-13 15:36:08.362 [main] ClothStore - User entered product quantity in search box
+[INFO ] 2026-04-13 15:36:08.541 [main] ClothStore - User clicked on add to cart button
+[INFO ] 2026-04-13 15:36:09.977 [main] ClothStore - User clicked on View cart link
+[INFO ] 2026-04-13 15:36:12.091 [main] ClothStore - User clicked on Checkout button
+[INFO ] 2026-04-13 15:36:13.595 [main] ClothStore - User clicked on place order button
+[INFO ] 2026-04-13 15:36:14.568 [main] ClothStore - User entered payment details on payments page
+[INFO ] 2026-04-13 15:36:17.419 [main] ClothStore - User clicked on submit button
